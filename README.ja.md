@@ -8,8 +8,6 @@
 
 ```bash
 npm install @fringeworks/react-text-fitting
-# または
-pnpm add @fringeworks/react-text-fitting
 ```
 
 `@fringeworks/text-fitting` は依存として一緒にインストールされます。
@@ -318,17 +316,21 @@ const ReadOnlyField = withTruncateText('input', { displayTextProp: 'value' });
 
 ### 型
 
-| 型                                                                                                                | 説明                                                                     |
-| ----------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------ |
-| `UseTruncateTextOptions`                                                                                          | `useTruncateText` のオプション（`TruncateTextControllerOptions` と同じ） |
-| `UseTruncateTextResult`                                                                                           | `useTruncateText` の戻り値                                               |
-| `UseResizeTextOptions`                                                                                            | `useResizeText` のオプション（`ResizeTextControllerOptions` と同じ）     |
-| `UseResizeTextResult`                                                                                             | `useResizeText` の戻り値                                                 |
-| `UseChooseTextOptions`                                                                                            | `useChooseText` のオプション（`ChooseTextControllerOptions` と同じ）     |
-| `UseChooseTextResult`                                                                                             | `useChooseText` の戻り値                                                 |
-| `UseFitTextOptions`                                                                                               | `useFitText` のオプション（`FitTextControllerOptions` と同じ）           |
-| `UseFitTextResult`                                                                                                | `useFitText` の戻り値                                                    |
-| `TruncateTextProps<C, K>`・`ResizeTextProps<C, K>`・`ChooseTextProps<C, K>`・`FitTextProps<C, K>`                 | HOC で作ったコンポーネントのプロパティ                                   |
-| `TruncateTextComponent<C, K>`・`ResizeTextComponent<C, K>`・`ChooseTextComponent<C, K>`・`FitTextComponent<C, K>` | HOC で作ったコンポーネント                                               |
-| `WithTextFittingOptions<K>`                                                                                       | HOC のオプション                                                         |
-| `FittingProps<C, V, O, K>`・`FittingComponent<C, V, O, K>`                                                        | 上の型の元になる型（包むコンポーネント、値の型、オプションの型から作る） |
+| 型                                                                                                                | 説明                                                                              |
+| ----------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------- |
+| `UseTruncateTextOptions`                                                                                          | `useTruncateText` のオプション（`TruncateTextControllerOptions` と同じ）          |
+| `UseTruncateTextResult`                                                                                           | `useTruncateText` の戻り値                                                        |
+| `UseResizeTextOptions`                                                                                            | `useResizeText` のオプション（`ResizeTextControllerOptions` と同じ）              |
+| `UseResizeTextResult`                                                                                             | `useResizeText` の戻り値                                                          |
+| `UseChooseTextOptions`                                                                                            | `useChooseText` のオプション（`ChooseTextControllerOptions` と同じ）              |
+| `UseChooseTextResult`                                                                                             | `useChooseText` の戻り値                                                          |
+| `UseFitTextOptions`                                                                                               | `useFitText` のオプション（`FitTextControllerOptions` と同じ）                    |
+| `UseFitTextResult`                                                                                                | `useFitText` の戻り値                                                             |
+| `TruncateTextProps<C, K>`・`ResizeTextProps<C, K>`・`ChooseTextProps<C, K>`・`FitTextProps<C, K>`                 | HOC で作ったコンポーネントのプロパティ                                            |
+| `TruncateTextComponent<C, K>`・`ResizeTextComponent<C, K>`・`ChooseTextComponent<C, K>`・`FitTextComponent<C, K>` | HOC で作ったコンポーネント                                                        |
+| `WithTextFittingOptions<K>`                                                                                       | HOC のオプション                                                                  |
+| `FittingProps<C, V, O, K>`・`FittingComponent<C, V, O, K>`                                                        | 上の型の元になる型（包むコンポーネント、値の型、オプションの型から作る）          |
+| `ChangeDependencies`                                                                                              | `refreshOn` に渡す、きっかけの値のオブジェクト（`@fringeworks/react-utils` の型） |
+| `TextWrap`                                                                                                        | `wrap` の値（`@fringeworks/text-fitting` の型）                                   |
+| `TruncatePosition`                                                                                                | `truncatePosition` の値（`@fringeworks/text-fitting` の型）                       |
+| `TruncateBoundary`                                                                                                | `truncateBoundary` の値（`@fringeworks/text-fitting` の型）                       |

@@ -65,3 +65,15 @@ export type FittingComponent<
 > = ForwardRefExoticComponent<
   PropsWithoutRef<FittingProps<C, V, O, K>> & RefAttributes<ComponentRef<C>>
 >;
+
+// 測り直すきっかけの型（HOC で作ったコンポーネントの `refreshOn`）。
+// 利用者が `@fringeworks/react-utils` を入れずに使えるよう、ここから export する
+export type { ChangeDependencies } from '@fringeworks/react-utils/hooks/useChangeEffect';
+
+// オプションの値の型（`wrap`・`truncatePosition`・`truncateBoundary`）。
+// 利用者が `@fringeworks/text-fitting` を入れずに使えるよう、ここから export する
+export type {
+  TextWrap,
+  TruncateBoundary,
+  TruncatePosition,
+} from '@fringeworks/text-fitting';

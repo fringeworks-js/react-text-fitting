@@ -8,8 +8,6 @@
 
 ```bash
 npm install @fringeworks/react-text-fitting
-# or
-pnpm add @fringeworks/react-text-fitting
 ```
 
 `@fringeworks/text-fitting` is installed together as a dependency.
@@ -332,3 +330,7 @@ The size and formatting that are measured are those of the element the `ref` is 
 | `TruncateTextComponent<C, K>`, `ResizeTextComponent<C, K>`, `ChooseTextComponent<C, K>`, `FitTextComponent<C, K>` | Components created by the HOCs                                                                             |
 | `WithTextFittingOptions<K>`                                                                                       | Options of the HOCs                                                                                        |
 | `FittingProps<C, V, O, K>`, `FittingComponent<C, V, O, K>`                                                        | The base types of the types above (built from the wrapped component, the value type, and the options type) |
+| `ChangeDependencies`                                                                                              | The object of trigger values passed to `refreshOn` (a type of `@fringeworks/react-utils`)                  |
+| `TextWrap`                                                                                                        | The values of `wrap` (a type of `@fringeworks/text-fitting`)                                               |
+| `TruncatePosition`                                                                                                | The values of `truncatePosition` (a type of `@fringeworks/text-fitting`)                                   |
+| `TruncateBoundary`                                                                                                | The values of `truncateBoundary` (a type of `@fringeworks/text-fitting`)                                   |
