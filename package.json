@@ -1,6 +1,6 @@
 {
   "name": "@fringeworks/react-text-fitting",
-  "version": "0.5.2",
+  "version": "0.5.3",
   "private": true,
   "description": "A library some will find handy, offering React hooks and components for @fringeworks/text-fitting, which fits text into an element by truncating it, resizing it, or choosing among candidates.",
   "keywords": [
@@ -37,12 +37,12 @@
     "tidy": "prettier --write \"src/**/*.{ts,tsx,js,jsx,json}\" --config ./prettier.tidy.config.ts"
   },
   "dependencies": {
-    "@fringeworks/react-utils": "^0.13.0",
+    "@fringeworks/react-utils": "^0.14.1",
     "@fringeworks/text-fitting": "^0.5.1",
-    "@fringeworks/utils": "^2.3.0"
+    "@fringeworks/utils": "^2.4.0"
   },
   "devDependencies": {
-    "@fringeworks/dev": "^0.13.4",
+    "@fringeworks/dev": "^0.14.0",
     "@storybook/addon-docs": "^10.6.7",
     "@storybook/react-vite": "^10.6.7",
     "@testing-library/react": "^16.3.3",
@@ -68,5 +68,5 @@
   "peerDependencies": {
     "react": "^18.0.0 || ^19.0.0"
   },
-  "packageManager": "pnpm@12.3.4+sha512.961aa41fb077da3a04a441d9f8e15ebc0c96da8ef710b2eb67bf9ee7cb0610eabd48f1fd85f51cffe73846785fa0f87c56a3a872a1d893f8446741b5cce45457"
+  "packageManager": "pnpm@12.21.0"
 }

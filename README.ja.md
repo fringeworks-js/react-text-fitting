@@ -89,7 +89,7 @@ function Title({ text }: { text: string }) {
 ```
 
 - 比べるのは1段目だけです。その場で作ったオブジェクト（`{ style }` など）を入れると、描画のたびに測り直します。`style` で書式を変える場合は、書式の値（`{ fontSize }` など）を入れてください
-- 好きなタイミングで測り直したい場合は、react-utils の `useExecutionMark` の値を入れます（`const [refreshAt, refresh] = useExecutionMark();` と `refreshOn={{ refreshAt }}`。`refresh()` を呼ぶたびに測り直します）
+- 好きなタイミングで測り直したい場合は、react-utils の `useExecutionAt` の値を入れます（`const [refreshAt, refresh] = useExecutionAt();` と `refreshOn={{ refreshAt }}`。`refresh()` を呼ぶたびに測り直します）
 
 hook では、戻り値の `refresh` を、書式を変えた後、画面に表示する前に呼びます。react-utils の `useChangeLayoutEffect` を使うと、コンポーネントの `refreshOn` と同じ動きになります（初回は呼ばないので、余分に測りません）。
 

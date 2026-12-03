@@ -89,7 +89,7 @@ With the components, pass the values that determine the formatting to `refreshOn
 ```
 
 - Only the first level is compared. Putting an object created during rendering (such as `{ style }`) measures again on every render. When you change the formatting with `style`, put the formatting values (such as `{ fontSize }`)
-- To measure again at any time, put the value of react-utils' `useExecutionMark` (`const [refreshAt, refresh] = useExecutionMark();` and `refreshOn={{ refreshAt }}`; it measures again every time `refresh()` is called)
+- To measure again at any time, put the value of react-utils' `useExecutionAt` (`const [refreshAt, refresh] = useExecutionAt();` and `refreshOn={{ refreshAt }}`; it measures again every time `refresh()` is called)
 
 With the hooks, call the returned `refresh` after changing the formatting and before the browser paints. react-utils' `useChangeLayoutEffect` gives the same behavior as the components' `refreshOn` (it is not called on the first render, so nothing is measured twice).
 

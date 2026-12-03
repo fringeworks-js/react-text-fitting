@@ -49,7 +49,7 @@ export type FittingProps<
      * 1段目のプロパティを `Object.is` で比べ、どれかが変わったら、画面に表示する前に測り直す。
      * 要素の大きさが変わらずに、文字の書式（font-size・letter-spacing など）だけが変わる場合に、
      * 書式を決めている値を渡す（例: `{ className, theme }`）。
-     * react-utils の `useExecutionMark` の値を入れると、要求のたびに測り直す（例: `{ refreshAt }`）
+     * react-utils の `useExecutionAt` の値を入れると、要求のたびに測り直す（例: `{ refreshAt }`）
      */
     refreshOn?: ChangeDependencies;
   };
